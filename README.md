@@ -34,23 +34,6 @@
 
 ---
 
-## 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=KrilleDev&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-## 🛠 Currently Working On
-
-- 🚀 Minecraft Plugins
-- 🌐 Web Development
-- ⚡ API Development
-- 📦 Open Source Projects
-
----
-
 ## 📫 Contact
 
 💬 Discord: **krilledev**
